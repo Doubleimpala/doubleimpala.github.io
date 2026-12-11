@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rasterizer &amp; raytracer — Tanmay Garudadri</title>
+  <link rel="icon" href="favicon.svg?v=20260918" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="ds/double-impala-design-system-d3e56450-a6f9-4d9f-a458-70f58b4d2fed/tokens/colors.css">
+  <link rel="stylesheet" href="ds/double-impala-design-system-d3e56450-a6f9-4d9f-a458-70f58b4d2fed/tokens/typography.css">
+  <link rel="stylesheet" href="ds/double-impala-design-system-d3e56450-a6f9-4d9f-a458-70f58b4d2fed/tokens/spacing.css">
+  <link rel="stylesheet" href="monet.css">
+  <link rel="stylesheet" href="gallery.css">
+  <script data-goatcounter="https://doubleimpala.goatcounter.com/count" defer src="goatcounter.js"></script>
+  <script src="monet-gallery.js" defer></script>
+  <script src="gallery.js" defer></script>
+</head>
+<body class="graphics-page">
+<div class="project-shell" style="min-height:100vh; display:flex; flex-direction:column;">
+  <nav style="display:flex; justify-content:flex-end; margin:0 auto; padding:24px 32px; box-sizing:border-box;"><a href="index.html#projects" style="font-size:13px;">← projects</a></nav>
+  <main class="art-section project-canvas">
+    <h1>Software rasterizer &amp; raytracer</h1>
+    <p class="graphics-intro">Selected outputs from my CS 418 graphics projects at UIUC. A rasterizer in Python and a raytracer in C++, built from scratch.</p>
+    <section class="graphics-group" aria-labelledby="rasterizer-title">
+      <h2 id="rasterizer-title">Rasterizer</h2>
+      <div class="work-gallery small-renders" aria-label="Rasterizer outputs">
+        <div class="gallery-viewport">
+          <figure class="gallery-slide"><a class="gallery-image" href="uploads/graphics/rasterizer/textures.png"><img src="uploads/graphics/rasterizer/textures.png" alt="Textured cube with Illinois block-I logos" width="256" height="256"></a><figcaption>Texture mapping on a cube.</figcaption></figure>
+          <figure class="gallery-slide"><a class="gallery-image" href="uploads/graphics/rasterizer/decals.png"><img src="uploads/graphics/rasterizer/decals.png" alt="Rasterizer output using texture decals" loading="lazy"></a><figcaption>Texture decals.</figcaption></figure>
+          <figure class="gallery-slide"><a class="gallery-image" href="uploads/graphics/rasterizer/perspective.png"><img src="uploads/graphics/rasterizer/perspective.png" alt="Rasterized triangles testing perspective-correct interpolation" loading="lazy"></a><figcaption>Perspective-correct interpolation.</figcaption></figure>
+          <figure class="gallery-slide"><a class="gallery-image" href="uploads/graphics/rasterizer/fsaa8.png"><img src="uploads/graphics/rasterizer/fsaa8.png" alt="Antialiased rasterized triangles" loading="lazy"></a><figcaption>Antialiasing with 8× supersampling per axis.</figcaption></figure>
+        </div>
+      </div>
+    </section>
+    <section class="graphics-group" aria-labelledby="raytracer-title">
+      <h2 id="raytracer-title">Raytracer</h2>
+      <div class="work-gallery small-renders" aria-label="Raytracer outputs">
+        <div class="gallery-viewport">
+          <figure class="gallery-slide"><a class="gallery-image" href="uploads/graphics/raytracer/shine3.png"><img src="uploads/graphics/raytracer/shine3.png" alt="Three reflective colored spheres" loading="lazy"></a><figcaption>Reflections between spheres.</figcaption></figure>
+          <figure class="gallery-slide"><a class="gallery-image" href="uploads/graphics/raytracer/trans1.png"><img src="uploads/graphics/raytracer/trans1.png" alt="Raytraced scene testing transparency" loading="lazy"></a><figcaption>Transparency.</figcaption></figure>
+          <figure class="gallery-slide"><a class="gallery-image" href="uploads/graphics/raytracer/dof.png"><img src="uploads/graphics/raytracer/dof.png" alt="Colored spheres receding into the distance" loading="lazy"></a><figcaption>Depth of field.</figcaption></figure>
+          <figure class="gallery-slide"><a class="gallery-image" href="uploads/graphics/raytracer/bounces.png"><img src="uploads/graphics/raytracer/bounces.png" alt="Repeated reflections in a grayscale scene" loading="lazy"></a><figcaption>Recursive ray bounces.</figcaption></figure>
+        </div>
+      </div>
+    </section>
+    <footer class="painting-note" style="padding:32px 0 0; margin:0;">Like the paintings? Me too! Check out more from <a href="https://www.claudemonetgallery.org/">Claude Monet</a></footer>
+  </main>
+</div>
+</body>
+</html>

@@ -41,33 +41,6 @@
       box-sizing: border-box;
       display: block;
     }
-    .section-nav {
-      position: fixed;
-      z-index: 10;
-      inset: 0 0 auto;
-      display: flex;
-      justify-content: center;
-      gap: 24px;
-      height: 32px;
-      background: #fff;
-    }
-    .section-nav a {
-      display: flex;
-      align-items: center;
-      color: #6e6e73;
-      font-size: 11px;
-      text-decoration: none;
-      border-bottom: 1px solid transparent;
-    }
-    .section-nav a[aria-current="location"],
-    .section-nav a:hover {
-      color: var(--color-accent);
-    }
-    .section-nav a[aria-current="location"] { border-bottom-color: currentColor; }
-    .section-nav a:focus-visible {
-      outline: 1px solid var(--color-accent);
-      outline-offset: 2px;
-    }
     #top, .art-section { scroll-margin-top: 48px; }
     .section-shell {
       display: flex;
@@ -75,7 +48,7 @@
       gap: var(--space-8);
     }
     .notes-layout > .section-shell {
-      gap: clamp(80px, 10svh, 112px);
+      gap: clamp(112px, 14svh, 160px);
     }
     .section-header {
       display: flex;
@@ -198,7 +171,7 @@
       left: -0.02em;
     }
     @media (max-width: 720px) {
-      .notes-layout > .section-shell { gap: var(--space-16); }
+      .notes-layout > .section-shell { gap: 88px; }
       .intro-text { width: 100%; }
       .entry-row { flex-wrap: wrap; }
       .entry-row > .entry-body { width: 100%; }
@@ -297,6 +270,14 @@
             </div>
           </div>
           <div class="entry-item">
+            <a class="entry-link-block" href="graphics.html">
+              <div class="entry-body">
+                <h3>Software rasterizer &amp; raytracer <span aria-hidden="true">↗</span></h3>
+                <p>Triangles, textures, light, and reflections. Selected renders from CS 418.</p>
+              </div>
+            </a>
+          </div>
+          <div class="entry-item">
             <div class="entry-row">
               <a class="entry-link-block" href="tiny-gpu.html">
                 <div class="entry-body">
@@ -331,17 +312,12 @@
 
     </div>
 
-    <nav class="section-nav" aria-label="Page sections">
-      <a href="#top" aria-current="location">Top</a>
-      <a href="#research">Research</a>
-      <a href="#projects">Projects</a>
-    </nav>
   </main>
+  <footer class="painting-note">Like the paintings? Me too! Check out more from <a href="https://www.claudemonetgallery.org/">Claude Monet</a></footer>
 
 </div>
 
 </x-dc>
 <script src="monet-gallery.js" defer></script>
-<script src="section-nav.js" defer></script>
 </body>
 </html>
