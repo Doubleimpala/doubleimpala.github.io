@@ -87,7 +87,7 @@ body { font-size: var(--text-base, 15px); }
   position: relative;
   inset: auto;
   width: 100%;
-  height: 72px;
+  height: clamp(176px, 22vw, 280px);
   flex-shrink: 0;
   order: -1;
   transform: none;

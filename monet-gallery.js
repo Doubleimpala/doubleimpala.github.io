@@ -34,9 +34,16 @@ function placeMonetPaintings() {
     .filter(section => !section.closest('x-dc'));
   // The document wrapper can mount after this script executes.
   if (!sections.length) return false;
+  const pinnedFiles = new Set(sections.map(section => section.dataset.painting).filter(Boolean));
+  const randomPaintings = pagePaintings.filter(painting => !pinnedFiles.has(painting.file));
+  let randomIndex = 0;
   sections.forEach((section, index) => {
     const existing = section.querySelector('.monet-piece');
-    const painting = pagePaintings[index];
+    const fixedFile = section.dataset.painting;
+    const painting = fixedFile
+      ? bundledPaintings.find(painting => painting.file === fixedFile)
+        || monetPaintings.find(painting => painting.file === fixedFile)
+      : randomPaintings[randomIndex++];
     // Never repeat an image if a future page has more sections than paintings.
     if (!painting) return;
     const selection = painting.file;
