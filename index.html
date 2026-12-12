@@ -53,6 +53,7 @@
     .notes-layout > .section-shell > .art-section + .art-section {
       margin-top: clamp(32px, 4svh, 48px);
     }
+    #projects .monet-piece img { object-position: center 22%; }
     .section-header {
       display: flex;
       flex-direction: column;
@@ -209,6 +210,10 @@
       </section>
 
       <section id="research" class="section-shell art-section" data-painting="the-flowered-garden-reproducti.jpg">
+        <figure class="monet-piece">
+          <img src="monet/the-flowered-garden-reproducti.jpg" alt="The Flowered Garden by Claude Monet" width="900" height="865" loading="lazy" decoding="async">
+          <figcaption>The Flowered Garden — Claude Monet</figcaption>
+        </figure>
         <div class="section-header">
           <h2 style="font-family:var(--font-display); font-size:var(--text-2xl); margin:0; letter-spacing:var(--tracking-tight);">Research</h2>
         </div>
@@ -251,7 +256,11 @@
         </div>
       </section>
 
-      <section id="projects" class="section-shell art-section" data-painting="antibes-in-the-morning-reprodu.jpg">
+      <section id="projects" class="section-shell art-section" data-painting="the-walk-woman-with-a-parasol-.jpg">
+        <figure class="monet-piece">
+          <img src="monet/the-walk-woman-with-a-parasol-.jpg" alt="Woman with a Parasol by Claude Monet" width="726" height="900" loading="lazy" decoding="async">
+          <figcaption>Woman with a Parasol — Claude Monet</figcaption>
+        </figure>
         <div class="section-header">
           <h2 style="font-family:var(--font-display); font-size:var(--text-2xl); margin:0; letter-spacing:var(--tracking-tight);">Projects</h2>
         </div>
@@ -313,6 +322,5 @@
 </div>
 
 </x-dc>
-<script src="monet-gallery.js" defer></script>
 </body>
 </html>
