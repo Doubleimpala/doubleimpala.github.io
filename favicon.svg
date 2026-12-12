@@ -1,11 +1,3 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Tanmay Garudadri favicon">
-  <defs>
-    <radialGradient id="sphere" cx="31%" cy="26%" r="76%">
-      <stop offset="0" stop-color="#d9cff0"/>
-      <stop offset="0.24" stop-color="#a68ad0"/>
-      <stop offset="0.58" stop-color="#6b47a0"/>
-      <stop offset="1" stop-color="#2b1747"/>
-    </radialGradient>
-  </defs>
-  <circle cx="32" cy="32" r="27" fill="url(#sphere)"/>
+  <circle cx="32" cy="32" r="27" fill="#c4b5e6"/>
 </svg>
